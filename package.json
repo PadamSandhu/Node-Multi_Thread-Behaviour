@@ -4,7 +4,9 @@
   "description": "Empirical benchmarks for Node.js event loop, libuv threadpool scheduling, OS socket I/O, and cluster worker isolation",
   "main": "src/threadpoolBench.js",
   "scripts": {
-    "bench:threadpool": "node src/threadpoolBench.js"
+    "bench:threadpool": "node src/threadpoolBench.js",
+    "bench:network": "node src/networkIoBench.js",
+    "bench:multitask": "node src/multitaskScheduler.js"
   },
   "keywords": [
     "nodejs",
