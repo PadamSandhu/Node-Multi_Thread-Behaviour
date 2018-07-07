@@ -1,0 +1,21 @@
+{
+  "name": "node-multi-thread-behaviour",
+  "version": "1.0.0",
+  "description": "Empirical benchmarks for Node.js event loop, libuv threadpool scheduling, OS socket I/O, and cluster worker isolation",
+  "main": "src/threadpoolBench.js",
+  "scripts": {
+    "bench:threadpool": "node src/threadpoolBench.js"
+  },
+  "keywords": [
+    "nodejs",
+    "libuv",
+    "event-loop",
+    "threadpool",
+    "concurrency"
+  ],
+  "author": "Padam Sandhu <sandhp7@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=8.10.0"
+  }
+}
