@@ -6,7 +6,8 @@
   "scripts": {
     "bench:threadpool": "node src/threadpoolBench.js",
     "bench:network": "node src/networkIoBench.js",
-    "bench:multitask": "node src/multitaskScheduler.js"
+    "bench:multitask": "node src/multitaskScheduler.js",
+    "server:single": "node src/serverSingle.js"
   },
   "keywords": [
     "nodejs",
@@ -19,5 +20,8 @@
   "license": "MIT",
   "engines": {
     "node": ">=8.10.0"
+  },
+  "dependencies": {
+    "express": "^4.16.3"
   }
 }
