@@ -9,7 +9,8 @@
     "bench:network": "node src/cli.js network",
     "bench:multitask": "node src/cli.js multitask",
     "server:single": "node src/serverSingle.js",
-    "server:cluster": "node src/serverCluster.js"
+    "server:cluster": "node src/serverCluster.js",
+    "test": "node test/concurrency.test.js"
   },
   "keywords": [
     "nodejs",
