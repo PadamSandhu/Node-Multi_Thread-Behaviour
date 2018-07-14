@@ -2,18 +2,21 @@
   "name": "node-multi-thread-behaviour",
   "version": "1.0.0",
   "description": "Empirical benchmarks for Node.js event loop, libuv threadpool scheduling, OS socket I/O, and cluster worker isolation",
-  "main": "src/threadpoolBench.js",
+  "main": "src/cli.js",
   "scripts": {
-    "bench:threadpool": "node src/threadpoolBench.js",
-    "bench:network": "node src/networkIoBench.js",
-    "bench:multitask": "node src/multitaskScheduler.js",
-    "server:single": "node src/serverSingle.js"
+    "start": "node src/cli.js",
+    "bench:threadpool": "node src/cli.js threadpool",
+    "bench:network": "node src/cli.js network",
+    "bench:multitask": "node src/cli.js multitask",
+    "server:single": "node src/serverSingle.js",
+    "server:cluster": "node src/serverCluster.js"
   },
   "keywords": [
     "nodejs",
     "libuv",
     "event-loop",
     "threadpool",
+    "cluster",
     "concurrency"
   ],
   "author": "Padam Sandhu <sandhp7@gmail.com>",
